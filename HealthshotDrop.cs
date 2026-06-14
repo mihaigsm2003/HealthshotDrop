@@ -11,7 +11,7 @@ namespace HealthshotDrop;
 public class HealthshotDrop : BasePlugin
 {
     public override string ModuleName => "Healthshot Drop";
-    public override string ModuleVersion => "1.1.0";
+    public override string ModuleVersion => "1.0.0";
     public override string ModuleAuthor => "GSM-RO";
 
     public override void Load(bool hotReload)

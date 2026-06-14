@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HealthshotDrop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cc39af6e9d738b0e35b5caa739325bc316efc1e6")]
 [assembly: System.Reflection.AssemblyProductAttribute("HealthshotDrop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HealthshotDrop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
