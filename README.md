@@ -1,6 +1,6 @@
 # Healthshot Drop
 
-A simple CounterStrikeSharp plugin for **CS2** that allows players to drop the Healthshot (syringe) using the normal drop key (**G**) or commands.
+A simple CounterStrikeSharp plugin for **CS2** that allows players to drop the Healthshot (syringe) using commands.
 
 ## Features
 
